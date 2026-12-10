@@ -4,7 +4,7 @@ DAW 向けのスペクトラム表示のオーディオプラグインです。�
 
 A spectrum analyzer for DAWs. It shows the level of the input at each frequency from 20 Hz to 20 kHz on a logarithmic axis, and passes the audio through unchanged. VST® 3 and CLAP formats for Windows x64 and Linux x86_64.
 
-音のプラグイン倉庫くんの[掲載ページ](https://audio-soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-spectrum-audio)から、検査を通った版を入手できます。 / Listed on [Audio Plugin Soko-kun](https://audio-soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-spectrum-audio?lang=en), which links only to releases that passed its checks.
+音のプラグイン倉庫くんの[掲載ページ](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-spectrum-audio)から、検査を通った版を入手できます。 / Listed on [Audio Plugin Soko-kun](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-spectrum-audio?lang=en), which links only to releases that passed its checks.
 
 ![DAW で再生中の音楽を表示している Simple Spectrum の窓 / The Simple Spectrum window showing music playing in a DAW](docs/images/demo.gif)
 
