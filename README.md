@@ -1,5 +1,7 @@
 # Simple Spectrum
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-spectrum-audio)
+
 DAW 向けのスペクトラム表示のオーディオプラグインです。入力の音の周波数ごとの大きさを、20 Hz から 20 kHz の対数の横軸に、なめらかな曲線で表示します。音は変えずにそのまま出力します。Windows x64 と Linux x86_64 向けに、VST® 3 と CLAP の形式で配布します。
 
 A spectrum analyzer for DAWs. It shows the level of the input at each frequency from 20 Hz to 20 kHz on a logarithmic axis, and passes the audio through unchanged. VST® 3 and CLAP formats for Windows x64 and Linux x86_64.
@@ -132,3 +134,11 @@ The source code, workflow, documentation, and logo of this plugin were written w
 ### 1.0.0
 
 - 最初の版です。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-spectrum-audio).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
