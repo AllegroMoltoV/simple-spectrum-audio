@@ -1,4 +1,7 @@
 {
   "name": "Simple Spectrum",
-  "category": "analyzer"
+  "category": "analyzer",
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
 }
